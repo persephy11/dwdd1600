@@ -1,0 +1,386 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 400;
+    margin: 0;
+    font-size: 16px;
+    background-color: #F2E6D8;
+    color: #393E2E;
+}
+
+header,
+nav,
+main,
+footer {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* header stuff here */
+header {
+    padding: 1rem 2vw;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    background-image: linear-gradient(to bottom, #F2E6D8, #e5dacb);
+}
+
+header img {
+    width: auto;
+    height: auto;
+    max-width: 100px;
+    max-height: 100px;
+}
+
+header span {
+    margin: 0;
+    color: #80512E;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/* small screen navigation */
+@media only screen and (max-width: 600px) {
+    nav ul {
+        margin: 0;
+        padding: 0;
+        list-style-type: none;
+    }
+
+    nav a {
+        display: block;
+        text-align: center;
+        padding: 0.8rem;
+        color: #80512E;
+        text-decoration: none;
+        border-bottom: solid 1px #e5dacb;
+        font-weight: 700;
+        text-transform: uppercase;
+    }
+
+    nav .active a {
+        background-color: #80512E;
+        color: #ffffff;
+        background-image: linear-gradient(to bottom, #80512E, #555924);
+    }
+}
+
+/* LARGE SCREEN NAVIGATION */
+@media only screen and (min-width: 601px) {
+    nav {
+        border-top: solid 1px #555924;
+    }
+
+    nav ul {
+        margin: 0;
+        padding: 0 2vw;
+        list-style-type: none;
+        display: flex;
+    }
+
+    nav a {
+        display: block;
+        padding: 1.2rem 1rem 0.3rem 1rem;
+        font-size: 1rem;
+        text-decoration: none;
+        color: #80512E;
+        font-weight: 600;
+        text-transform: uppercase;
+        text-align: center;
+        border-bottom: solid 2px #F2E6D8;
+    }
+
+    nav .active a {
+        border-bottom: solid 2px #80512E;
+        font-weight: 700;
+    }
+
+    nav a:hover {
+        color: #393E2E;
+    }
+}
+
+/* main stuff here */
+main {
+    padding: 1rem 2vw;
+}
+
+main h1 {
+    color: #80512E;
+    font-size: 2.5rem;
+    margin: 0.5rem 0 0.8rem 0;
+    font-weight: 700;
+}
+
+main h2 {
+    color: #555924;
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-top: 1.5rem;
+    margin-bottom: 0.2rem;
+}
+
+main p {
+    color: #393E2E;
+    margin: 0 0 0.8rem 0;
+    line-height: 150%;
+    font-size: 1.2rem;
+}
+
+main a {
+    color: #80512E;
+}
+
+main a:hover {
+    background-color: #e5dacb;
+}
+
+.hero {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+/* Floated wrapped image */
+.wrapimage {
+    width: 40%;
+    margin: 0 0 15px 2vw;
+    float: right;
+}
+
+.wrapimage img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    display: block;
+}
+
+.wrapimage figcaption {
+    text-align: center;
+    font-size: 0.85rem;
+    color: #555924;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+/* Gallery styles */
+.angeloGallery {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.angeloGallery section {
+    flex-basis: 50%;
+    margin: 1rem 0;
+    padding-right: 2%;
+}
+
+.angeloGallery span {
+    display: block;
+    text-align: center;
+    font-weight: 700;
+    color: #80512E;
+    margin-top: 0.35rem;
+}
+
+.angeloGallery img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    height: auto;
+    border-radius: 5px;
+    display: block;
+}
+
+.angeloGallery img:hover {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Lists and semantic blocks */
+main ol {
+    padding: 0.75rem 35px;
+    background-color: #e5dacb;
+    border-radius: 6px;
+}
+
+main ol li {
+    margin-bottom: 0.4rem;
+    line-height: 1.5;
+}
+
+main dl dt {
+    color: #80512E;
+    font-weight: 700;
+    margin-top: 1rem;
+    font-size: 1.05rem;
+}
+
+main dl dd {
+    color: #555924;
+    font-size: 0.95rem;
+    margin-left: 20px;
+    line-height: 1.4;
+}
+
+main ul {
+    list-style-type: circle;
+    padding-left: 25px;
+}
+
+main ul li {
+    line-height: 135%;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+main strong {
+    font-weight: 700;
+    color: #80512E;
+}
+
+main em {
+    font-weight: 400;
+    font-style: italic;
+}
+
+main address {
+    font-style: normal;
+    background-color: #B98874;
+    color: #F2E6D8;
+    padding: 0.6rem 0.9rem;
+    border-radius: 8px;
+    border: 1px solid #555924;
+    width: fit-content;
+    margin-top: 0.5rem;
+}
+
+main address a {
+    color: #F2E6D8;
+    font-weight: 700;
+}
+
+main address a:hover {
+    color: #393E2E;
+}
+
+/* Form Styling (.myForm) */
+.myForm {
+    max-width: 650px;
+}
+
+.myForm fieldset {
+    border: 1px solid #555924;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    background-color: #f7ede2;
+    padding: 0.8rem 1.2rem;
+}
+
+.myForm legend {
+    color: #80512E;
+    font-size: 1rem;
+    font-weight: 700;
+    padding: 0 0.4rem;
+}
+
+.myForm label {
+    margin: 0.6rem 0;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #393E2E;
+    display: block;
+}
+
+.myForm select,
+.myForm [type=text],
+.myForm [type=email],
+.myForm [type=tel],
+.myForm textarea {
+    display: block;
+    border: solid 1px #555924;
+    padding: 0.4rem 0.6rem;
+    width: 280px;
+    border-radius: 0.3rem;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 0.95rem;
+    color: #393E2E;
+    background-color: #ffffff;
+    margin-top: 0.3rem;
+}
+
+.myForm textarea {
+    width: 100%;
+    max-width: 450px;
+    height: 6rem;
+}
+
+.myForm :required {
+    background-color: rgba(185, 136, 116, 0.2);
+}
+
+.myForm label.check-label,
+.myForm label.radio-label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.myForm [type=radio],
+.myForm [type=checkbox] {
+    accent-color: #80512E;
+    margin: 0;
+    cursor: pointer;
+}
+
+.myForm [type=submit] {
+    background-image: linear-gradient(180deg, #80512E, #555924);
+    border: 1px solid #555924;
+    padding: 0.9rem 2rem;
+    border-radius: 10px;
+    color: #F2E6D8;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    margin: 1rem 0 0 0;
+}
+
+.myForm [type=submit]:hover {
+    background-image: none;
+    background-color: #555924;
+    color: #ffffff;
+}
+
+/* footer stuff here */
+footer {
+    border-top: solid #80512E 1px;
+    text-align: center;
+    color: #80512E;
+    font-size: 0.8rem;
+    padding: 1rem 0;
+    clear: both;
+}
+
+footer a {
+    color: #80512E;
+}
+
+@media only screen and (max-width: 600px) {
+    .angeloGallery section {
+        flex-basis: 100%;
+        padding-right: 0;
+    }
+
+    .wrapimage {
+        float: none;
+        width: 100%;
+        margin: 0 0 1rem 0;
+    }
+}
