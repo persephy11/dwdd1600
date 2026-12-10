@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Persephone Stephens">
+    <meta name="description" content="Request additional vacation information from Budget Vacations.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Budget Vacations | Contact</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.png" alt="Budget Vacations compass logo" width="56" height="56">
+        <span class="site-title">Budget Vacations</span>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="video.html">Video Clip</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li class="active"><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Request Additional Information</h1>
+        <p>Complete the form below and we will send custom budget options to your inbox.</p>
+
+        <form action="thanks.html" method="get" class="contact-form">
+            <fieldset>
+                <legend>Traveler Details</legend>
+
+                <div class="field-group">
+                    <label for="full-name">Full Name *</label>
+                    <input type="text" id="full-name" name="fullName" required>
+                </div>
+
+                <div class="field-group">
+                    <label for="email-address">Email Address *</label>
+                    <input type="email" id="email-address" name="email" required>
+                </div>
+
+                <div class="field-group">
+                    <label for="departure-city">Departure City *</label>
+                    <input type="text" id="departure-city" name="departureCity" required>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Trip Preferences</legend>
+
+                <div class="field-group">
+                    <label for="destination-choice">Preferred Destination *</label>
+                    <select id="destination-choice" name="destination" required>
+                        <option value="">Choose a destination</option>
+                        <option value="san-diego">San Diego, California</option>
+                        <option value="moab">Moab, Utah</option>
+                        <option value="savannah">Savannah, Georgia</option>
+                        <option value="clearwater">Clearwater, Florida</option>
+                    </select>
+                </div>
+
+                <p class="comment-label">Travel Group Type *</p>
+                <label class="choice-item">
+                    <input type="radio" name="groupType" value="solo-couple" required>
+                    Solo or Couple
+                </label>
+                <label class="choice-item">
+                    <input type="radio" name="groupType" value="family">
+                    Family with Kids
+                </label>
+                <label class="choice-item">
+                    <input type="radio" name="groupType" value="friends-group">
+                    Friends or Small Group
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Questions &amp; Comments</legend>
+                <label for="comments" class="comment-label">Travel Dates, Budget Target, or Questions</label>
+                <textarea id="comments" name="comments"></textarea>
+            </fieldset>
+
+            <button type="submit" class="submit-btn">Send Request</button>
+        </form>
+    </main>
+
+    <footer>
+       <p>&copy; 2026 Budget Vacations &bull; Persephone Stephens &bull;<a href="contact.html">Request Trip Info</a></p>
+    </footer>
+</body>
+
+</html>
